@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(-45deg,#ff6ec4,#7873f5,#6dd5ed,#fcb045);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:25px;
+    color:white;
+    text-align:center;
+    box-shadow:0 0 40px rgba(255,255,255,.3);
+    animation:zoom 2s;
+}
+
+h1{
+    font-size:60px;
+}
+
+h2{
+    margin-top:15px;
+    font-size:45px;
+}
+
+p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+@keyframes zoom{
+    from{
+        transform:scale(.3);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+/* Twinkling Stars */
+.stars{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 2px, transparent 2px),
+        radial-gradient(white 1.5px, transparent 1.5px);
+    background-size:120px 120px,180px 180px,250px 250px;
+    background-position:0 0,60px 60px,120px 120px;
+    opacity:.5;
+    animation:twinkle 6s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes twinkle{
+    0%{
+        opacity:.2;
+    }
+    50%{
+        opacity:.8;
+    }
+    100%{
+        opacity:.2;
+    }
+}
+setTimeout(function(){
+
+    document.getElementById("loading").style.display="none";
+
+    document.getElementById("main").style.display="flex";
+
+},4000);
