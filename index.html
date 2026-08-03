@@ -1,44 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Happy Birthday Diiii ❤️</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div id="loading">
+    <!-- Loading Screen -->
+    <div id="loading">
+        <h3>🎁 A Special Surprise For... 🎁</h3>
+        <h1>❤️ Diiii ❤️</h1>
+        <div class="loader"></div>
+    </div>
 
-    <h3>A Special Surprise For...</h3>
+    <!-- Main Content -->
+    <div id="main" style="display:none;">
 
-    <h1>Diiii ❤️</h1>
+        <div class="stars"></div>
+        <div class="balloons"></div>
+        <div class="hearts"></div>
 
-    <div class="loader"></div>
+        <div class="card" id="card">
 
-</div>
+            <img id="slideshow" src="images/photo1.jpeg" alt="Birthday Photo">
 
-<div id="main" style="display:none;">
+            <h1>🎂 Happy Birthday 🎂</h1>
 
-    <div class="stars"></div>
+            <h2>💖 Diiii 💖</h2>
 
-    <div class="card">
+            <p>
+                Someone very special deserves the happiest birthday ever! ✨
+            </p>
 
-        <h1>🎂 Happy Birthday 🎂</h1>
+            <button id="giftBtn">
+                🎁 Open Your Surprise 🎁
+            </button>
 
-        <h2>❤️ Diiii ❤️</h2>
+            <div id="giftMessage" style="display:none;">
 
-        <p>Someone very special deserves the happiest birthday ever! ✨</p>
+                <h2>🎉 Happy Birthday Diiii 🎉</h2>
+
+                <p>
+                    Wishing you endless happiness,<br>
+                    success, good health,<br>
+                    beautiful memories,<br>
+                    and lots of smiles. ❤️
+                </p>
+
+                <p>
+                    May every dream come true,<br>
+                    may every day bring joy,<br>
+                    and may you always stay<br>
+                    happy, healthy and blessed. 🌸
+                </p>
+
+                <p>
+                    Thank you for being such an
+                    amazing person. Never stop
+                    smiling because your smile
+                    makes everyone's day brighter. ✨
+                </p>
+
+                <h3>🎂 Have the Most Wonderful Birthday! 🎂</h3>
+
+                <p style="margin-top:10px;font-size:13px;opacity:.9;">
+                    Made with ❤️ just for you
+                </p>
+
+            </div>
+
+        </div>
 
     </div>
 
-</div>
-<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
-<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
 
-<audio id="music" autoplay loop>
-    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    <script src="script.js"></script>
+
+   <audio id="music" controls autoplay loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
 </audio>
+    <script>
+        document.addEventListener("click", function () {
+            const music = document.getElementById("music");
+            music.play().catch(() => {});
+        }, { once: true });
+    </script>
+
 </body>
+
 </html>
